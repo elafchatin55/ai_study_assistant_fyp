@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "98262060228",
+    "project_id": "fir-lab-79188",
+    "storage_bucket": "fir-lab-79188.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:98262060228:android:1060974fef727506888d91",
+        "android_client_info": {
+          "package_name": "com.example.ai_study_assistant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYfUW7kESl-y7z93WbtwFmEf1QPSIdGPw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:98262060228:android:cb3307dd0b7cee1f888d91",
+        "android_client_info": {
+          "package_name": "com.example.lab_1_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYfUW7kESl-y7z93WbtwFmEf1QPSIdGPw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
